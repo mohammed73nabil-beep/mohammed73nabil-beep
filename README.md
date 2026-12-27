@@ -34,6 +34,8 @@ const engineer = {
   ],
   philosophy: "Engineering real-world, technically deep systems—not surface-level demos."
 };
+```
+
 ---
 
 ### 📊 Key Highlights & Metrics
@@ -67,8 +69,9 @@ const engineer = {
 
 **AI, Data Science & BI**  
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn,anaconda" />
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 
 **DevOps & Tools**  
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" />
@@ -212,11 +215,6 @@ flowchart TD
 ---
 
 ### 📈 GitHub Analytics
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=mohammed73nabil-beep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed73nabil-beep&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammed73nabil-beep&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" />
