@@ -15,11 +15,10 @@
   <img src="https://komarev.com/ghpvc/?username=mohammed73nabil-beep&label=Views&color=00B4D8&style=for-the-badge" alt="Profile Views" />
 </div>
 
----
 
 ### 👨‍💻 About Me
 
-```typescript
+```
 const engineer = {
   name: "Mohammed Nabil Aburas",
   role: "Full-Stack Developer & Business Systems Engineer",
@@ -35,6 +34,7 @@ const engineer = {
   philosophy: "Engineering real-world, technically deep systems—not surface-level demos."
 };
 ---
+```
 
 ### 📊 Key Highlights & Metrics
 
@@ -50,9 +50,7 @@ const engineer = {
   </table>
 </div>
 
----
-
-### 🛠️ Tech Stack
+🛠️ Tech Stack
 
 <div align="center">
 
@@ -89,7 +87,7 @@ flowchart TD
     D --> G[(MySQL Multi-Branch DB)]
     E --> H[ZATCA Fatoora Portal]
     F --> I[LightGBM / SHAP / Monte Carlo]
-```
+
 
 ---
 
