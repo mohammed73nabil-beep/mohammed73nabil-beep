@@ -17,7 +17,14 @@
 
 ---
 
-### 👨‍💻 About Me
+<div dir="rtl" align="right">
+
+### 👨‍💻 من أنا | About Me
+
+أنا **محمد نبيل أبوراس**، مطور برمجيات متكامل ومهندس أنظمة أعمال (**Full-Stack Developer & Business Systems Engineer**) ومؤسس **MDAR SOFT**.  
+أتخصص في بناء الأنظمة المؤسسية الحقيقية والعميقة تقنياً: من **أنظمة ERP والمحاسبة متعددة الفروع** والربط مع **الفوترة الإلكترونية السعودية (ZATCA المرحلة الثانية)**، إلى **منظومات التجارة الإلكترونية (Flutter + Laravel)**، وصولاً إلى **منصات التحليل المالي وذكاء القرار بالذكاء الاصطناعي**.
+
+</div>
 
 ```typescript
 const engineer = {
@@ -26,33 +33,29 @@ const engineer = {
   brand: "MDAR SOFT",
   location: "Sana'a, Yemen (Working Remotely across KSA & MENA)",
   education: "B.Sc. in Information Technology Engineering (Class of 2026)",
-  coreFocus: [
-    "Enterprise ERP & Multi-Branch General Ledger Accounting",
-    "ZATCA Phase 2 E-Invoicing & XML Cryptographic Signing",
-    "Cross-Platform E-Commerce Ecosystems (Flutter + Laravel)",
-    "AI Decision Intelligence, Forecasting & Anomaly Detection"
-  ],
   philosophy: "Engineering real-world, technically deep systems—not surface-level demos."
 };
+```
+
 ---
 
-### 📊 Key Highlights & Metrics
+### 📊 أبرز المؤشرات | Key Highlights
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="20%"><h3>10+</h3><sub>Production Systems & Websites</sub></td>
-      <td align="center" width="20%"><h3>ZATCA P2</h3><sub>XML Signed & Reported</sub></td>
-      <td align="center" width="20%"><h3>4+</h3><sub>ERP & SaaS Platforms</sub></td>
-      <td align="center" width="20%"><h3>Full-Stack</h3><sub>Web • Mobile • AI</sub></td>
-      <td align="center" width="20%"><h3>100%</h3><sub>Clean Architecture</sub></td>
+      <td align="center" width="20%"><h3>10+</h3><sub>أنظمة ومواقع إنتاجية</sub></td>
+      <td align="center" width="20%"><h3>ZATCA P2</h3><sub>توقيع وربط XML فعلي</sub></td>
+      <td align="center" width="20%"><h3>4+</h3><sub>منصات ERP و SaaS</sub></td>
+      <td align="center" width="20%"><h3>Full-Stack</h3><sub>ويب • موبايل • ذكاء اصطناعي</sub></td>
+      <td align="center" width="20%"><h3>100%</h3><sub>هندسة برمجية نظيفة</sub></td>
     </tr>
   </table>
 </div>
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ التقنيات والأدوات | Tech Stack
 
 <div align="center">
 
@@ -67,8 +70,9 @@ const engineer = {
 
 **AI, Data Science & BI**  
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn,anaconda" />
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 
 **DevOps & Tools**  
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" />
@@ -77,7 +81,7 @@ const engineer = {
 
 ---
 
-### 🏗️ System Architecture & Design
+### 🏗️ معمارية الأنظمة | System Architecture
 
 ```mermaid
 flowchart TD
@@ -93,130 +97,125 @@ flowchart TD
 
 ---
 
-### 📋 Skills Matrix
+### 📋 مصفوفة المهارات | Skills Matrix
 
-| Domain | Core Technologies | Proficiency |
+| المجال | التقنيات الأساسية | المستوى |
 | :--- | :--- | :---: |
-| **Backend Engineering** | Laravel 12, PHP 8.3, REST APIs, Multi-Tenancy | ⭐⭐⭐⭐⭐ |
-| **Frontend Engineering** | React.js, Inertia.js, Next.js, Tailwind CSS | ⭐⭐⭐⭐⭐ |
-| **Mobile Engineering** | Flutter, Dart, State Management, REST Sync | ⭐⭐⭐⭐☆ |
-| **Accounting & ERP** | General Ledger, COGS, IMEI Tracking, ZATCA Phase 2 | ⭐⭐⭐⭐⭐ |
-| **AI & Data Analytics** | Python, FastAPI, LightGBM, SHAP, Power BI | ⭐⭐⭐⭐☆ |
-| **Deployment & SEO** | Hostinger SSH, Linux, Search Console, Analytics | ⭐⭐⭐⭐☆ |
+| **تطوير الواجهات الخلفية (Backend)** | Laravel 12, PHP 8.3, REST APIs, Multi-Tenancy | ⭐⭐⭐⭐⭐ |
+| **تطوير الواجهات الأمامية (Frontend)** | React.js, Inertia.js, Next.js, Tailwind CSS | ⭐⭐⭐⭐⭐ |
+| **تطوير تطبيقات الموبايل (Mobile)** | Flutter, Dart, State Management, REST Sync | ⭐⭐⭐⭐☆ |
+| **الأنظمة المحاسبية و ERP** | General Ledger, COGS, IMEI Tracking, ZATCA Phase 2 | ⭐⭐⭐⭐⭐ |
+| **الذكاء الاصطناعي وتحليل البيانات** | Python, FastAPI, LightGBM, SHAP, Power BI | ⭐⭐⭐⭐☆ |
+| **النشر وتحسين محركات البحث (SEO)** | Hostinger SSH, Linux, Search Console, Analytics | ⭐⭐⭐⭐☆ |
 
 ---
 
-### 🧭 Development Journey
+### 🧭 مسار التطوير | Development Journey
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="33%"><b>01. Foundations</b><br/><sub>IT Engineering, Databases & Core Algorithms</sub></td>
-      <td align="center" width="33%"><b>02. Commercial Web</b><br/><sub>Production Websites & SEO for KSA Enterprises</sub></td>
-      <td align="center" width="33%"><b>03. ERP & SaaS</b><br/><sub>Multi-Branch Accounting, POS & ZATCA Phase 2</sub></td>
+      <td align="center" width="33%"><b>01. التأسيس الهندسي</b><br/><sub>هندسة تقنية المعلومات، قواعد البيانات والخوارزميات</sub></td>
+      <td align="center" width="33%"><b>02. الويب التجاري</b><br/><sub>بناء مواقع إنتاجية وتحسين SEO لشركات في السعودية</sub></td>
+      <td align="center" width="33%"><b>03. أنظمة ERP و SaaS</b><br/><sub>المحاسبة متعددة الفروع، نقاط البيع وZATCA المرحلة 2</sub></td>
     </tr>
     <tr>
-      <td align="center" width="33%"><b>04. Mobile Ecosystems</b><br/><sub>Flutter E-Commerce synced with Laravel APIs</sub></td>
-      <td align="center" width="33%"><b>05. AI & Analytics</b><br/><sub>FastAPI, LightGBM, SHAP & Decision Intelligence</sub></td>
-      <td align="center" width="33%"><b>06. MDAR SOFT</b><br/><sub>Leading Enterprise Business Systems Engineering</sub></td>
+      <td align="center" width="33%"><b>04. منظومات الموبايل</b><br/><sub>تطبيقات تجارة إلكترونية بـ Flutter مرتبطة بـ Laravel</sub></td>
+      <td align="center" width="33%"><b>05. الذكاء الاصطناعي والبيانات</b><br/><sub>FastAPI وLightGBM وSHAP ومنصات ذكاء القرار</sub></td>
+      <td align="center" width="33%"><b>06. MDAR SOFT</b><br/><sub>قيادة وتطوير أنظمة الأعمال المؤسسية المتكاملة</sub></td>
     </tr>
   </table>
 </div>
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 أبرز الأنظمة والمشاريع | Featured Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🏢 MDAR SOFT ERP System</h4>
-      <p align="center">
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">🏢 نظام MDAR SOFT ERP</h4>
+      <p align="center" dir="ltr">
         <code>Laravel 12</code> <code>React</code> <code>Inertia.js</code> <code>MySQL</code>
       </p>
-      <p>Multi-branch Accounting & ERP platform with fail-closed branch isolation, General Ledger, POS, IMEI/Serial inventory tracking, automated COGS, and <b>ZATCA Phase 2</b> XML e-invoicing.</p>
+      <p>نظام محاسبي وإداري متكامل متعدد الفروع بعزل أمني صارم، يشمل الأستاذ العام، نقاط البيع (POS)، تتبع المخزون بالرقم التسلسلي وIMEI، حساب تكلفة البضاعة المباعة تلقائياً، والربط والتوقيع المباشر مع <b>الفوترة الإلكترونية ZATCA المرحلة الثانية</b>.</p>
     </td>
-    <td width="50%" valign="top">
-      <h4 align="center">🧠 Decision Intelligence Platform</h4>
-      <p align="center">
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">🧠 منصة ذكاء القرار (Decision Intelligence)</h4>
+      <p align="center" dir="ltr">
         <code>Python</code> <code>FastAPI</code> <code>LightGBM</code> <code>SHAP</code> <code>React</code>
       </p>
-      <p>AI-powered financial and operational analytics engine featuring predictive forecasting, explainable AI (SHAP), Isolation Forest anomaly detection, and Monte Carlo risk simulations.</p>
+      <p>محرك تحليلات مالية وتشغيلية مدعوم بالذكاء الاصطناعي للتنبؤ المالي وتفسير النتائج عبر <b>SHAP</b>، مع اكتشاف الحالات الشاذة (Isolation Forest) ومحاكاة المخاطر بطريقة مونت كارلو.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">📱 E-Commerce Ecosystem</h4>
-      <p align="center">
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">📱 منظومة التجارة الإلكترونية المتكاملة</h4>
+      <p align="center" dir="ltr">
         <code>Flutter</code> <code>Dart</code> <code>Laravel 12</code> <code>React</code>
       </p>
-      <p>End-to-end shopping ecosystem combining a cross-platform Flutter app, stock-locking Laravel REST API with ZATCA QR, and a full React/Inertia admin dashboard (RMA, Coupons, Analytics).</p>
+      <p>تطبيق تسوق متعدد المنصات مرتبط بـ REST API عالي الموثوقية مع حجز المخزون والضريبة ورمز ZATCA QR، ولوحة تحكم شاملة لإدارة الطلبات والمرتجعات (RMA) والكوبونات والتحليلات.</p>
     </td>
-    <td width="50%" valign="top">
-      <h4 align="center">📄 Oroud (عُروض) SaaS</h4>
-      <p align="center">
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">📄 منصة عُروض (Oroud SaaS)</h4>
+      <p align="center" dir="ltr">
         <code>Laravel</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>MySQL</code>
       </p>
-      <p>Multi-tenant quotation and contract management SaaS featuring ZATCA Phase 2 QR generation, WhatsApp integration, milestone tracking, and a super-admin control panel.</p>
+      <p>منصة سحابية متعددة المستأجرين لإدارة عروض الأسعار والعقود، تدعم توليد رمز ZATCA QR، والربط مع واتساب، وتتبع مراحل التنفيذ، مع لوحة إدارة مركزية.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🏭 Caravan Manufacturing ERP</h4>
-      <p align="center">
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">🏭 نظام ERP لتصنيع الكرفانات</h4>
+      <p align="center" dir="ltr">
         <code>Laravel 12</code> <code>Filament v5</code> <code>React</code> <code>MySQL</code>
       </p>
-      <p>Custom industrial ERP built for caravan manufacturing with automated Bill of Materials (BOM) cost calculation, Kanban production boards, and role-based access control.</p>
+      <p>نظام صناعي مخصص لمصانع الكرفانات يتضمن حساب تكلفة المواد (BOM) تلقائياً، ولوحات متابعة الإنتاج بنظام Kanban، وصلاحيات دقيقة للفرق.</p>
     </td>
-    <td width="50%" valign="top">
-      <h4 align="center">💊 Pharmacy Management System</h4>
-      <p align="center">
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">💊 نظام إدارة الصيدليات</h4>
+      <p align="center" dir="ltr">
         <code>Laravel 11</code> <code>React</code> <code>Vite</code> <code>MySQL</code>
       </p>
-      <p>Local-first pharmacy operations system incorporating high-speed POS, batch expiration tracking, supplier purchasing workflows, and real-time financial reporting.</p>
+      <p>نظام تشغيل متكامل للصيدليات يضم نقطة بيع سريعة، وتتبع تواريخ الصلاحية والتشغيلات، وإدارة المشتريات والموردين، وتقارير مالية فورية.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🎯 Current Focus
+### 🎯 التركيز الحالي | Current Focus
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="25%"><b>🏢 Enterprise ERP</b><br/><sub>Scaling MDAR SOFT ERP & ZATCA B2B</sub></td>
-      <td align="center" width="25%"><b>🧠 Applied AI</b><br/><sub>Financial Forecasting & Decision Support</sub></td>
-      <td align="center" width="25%"><b>📱 Mobile Apps</b><br/><sub>High-Performance Flutter Ecosystems</sub></td>
-      <td align="center" width="25%"><b>🎓 Graduation 2026</b><br/><sub>IT Engineering Capstone Platforms</sub></td>
+      <td align="center" width="25%"><b>🏢 أنظمة ERP</b><br/><sub>تطوير MDAR SOFT ERP وربط ZATCA B2B</sub></td>
+      <td align="center" width="25%"><b>🧠 الذكاء التطبيقي</b><br/><sub>التنبؤ المالي ودعم القرار</sub></td>
+      <td align="center" width="25%"><b>📱 تطبيقات الموبايل</b><br/><sub>منظومات Flutter عالية الأداء</sub></td>
+      <td align="center" width="25%"><b>🎓 تخرج 2026</b><br/><sub>مشاريع هندسة تقنية المعلومات</sub></td>
     </tr>
   </table>
 </div>
 
 ---
 
-### 💡 Development Philosophy
+### 💡 فلسفة التطوير | Development Philosophy
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="20%"><b>Fail-Closed Security</b></td>
-      <td align="center" width="20%"><b>Zero-Variance Accounting</b></td>
-      <td align="center" width="20%"><b>Clean Architecture</b></td>
-      <td align="center" width="20%"><b>Real-World Impact</b></td>
-      <td align="center" width="20%"><b>Continuous Testing</b></td>
+      <td align="center" width="20%"><b>أمان صارم<br/>(Fail-Closed)</b></td>
+      <td align="center" width="20%"><b>دقة محاسبية<br/>صفرية الفروقات</b></td>
+      <td align="center" width="20%"><b>معمارية نظيفة<br/>قابلة للتوسع</b></td>
+      <td align="center" width="20%"><b>أنظمة حقيقية<br/>بأثر فعلي</b></td>
+      <td align="center" width="20%"><b>اختبار وتدقيق<br/>مستمر</b></td>
     </tr>
   </table>
 </div>
 
 ---
 
-### 📈 GitHub Analytics
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=mohammed73nabil-beep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed73nabil-beep&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8" />
-</div>
+### 📈 إحصائيات GitHub | GitHub Analytics
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammed73nabil-beep&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" />
@@ -230,7 +229,7 @@ flowchart TD
 
 ---
 
-### 🐍 Contribution Snake
+### 🐍 نشاط المساهمات | Contribution Snake
 
 <div align="center">
   <picture>
@@ -242,7 +241,7 @@ flowchart TD
 
 ---
 
-### ⚙️ Software Engineering Process
+### ⚙️ منهجية هندسة البرمجيات | Engineering Process
 
 ```mermaid
 flowchart LR
@@ -254,10 +253,13 @@ flowchart LR
 
 ---
 
-### 🤝 Connect With Me
+### 🤝 تواصل معي | Connect With Me
+
+<div align="center" dir="rtl">
+  <p><b>متاح لتصميم وبناء أنظمة الأعمال (ERP)، وتطوير التطبيقات والمنصات، والاستشارات التقنية</b></p>
+</div>
 
 <div align="center">
-  <p><b>Open for Enterprise Systems Architecture, ERP Consulting & Full-Stack Collaborations</b></p>
   <a href="mailto:mohammed.73.nabil@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://wa.me/967781582995"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 </div>
