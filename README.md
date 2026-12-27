@@ -1,341 +1,234 @@
+<!-- ==================== 1. HERO BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A4D8C,100:00B4D8&height=220&section=header&text=محمد%20نبيل%20أبوراس&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=مهندس%20نظم%20وحلول%20أعمال%20%7C%20هندسة%20البرمجيات%20%7C%20مدار&descAlignY=62&descSize=16" width="100%" />
-</div><div align="center">م. محمد نبيل أبوراس
+  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A4D8C,100:00B4D8&height=210&section=header&text=MOHAMMED%20NABIL%20ABURAS&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Business%20Systems%20Engineer%20%7C%20MDAR%20SOFT&descAlignY=62&descSize=16](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A4D8C,100:00B4D8&height=210&section=header&text=MOHAMMED%20NABIL%20ABURAS&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Business%20Systems%20Engineer%20%7C%20MDAR%20SOFT&descAlignY=62&descSize=16)" width="100%" />
+</div>
 
-مهندس نظم وحلول أعمال | Software & Business Systems Engineer
+<!-- ==================== 2. TYPING ANIMATION & BADGES ==================== -->
+<div align="center">
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&repeat=true&width=720&height=45&lines=Architecting+Enterprise+ERP+%26+Accounting+Systems;Building+AI-Driven+Decision+Intelligence+Platforms;ZATCA+Phase+2+%7C+Laravel+12+%7C+React+%7C+Flutter+%7C+Python](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&repeat=true&width=720&height=45&lines=Architecting+Enterprise+ERP+%26+Accounting+Systems;Building+AI-Driven+Decision+Intelligence+Platforms;ZATCA+Phase+2+%7C+Laravel+12+%7C+React+%7C+Flutter+%7C+Python)" alt="Typing SVG" />
+</div>
 
-أبني أنظمة، لا مجرد أكواد.
+<div align="center">
+  <a href="mailto:mohammed.73.nabil@gmail.com"><img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)" /></a>
+  <a href="[https://wa.me/967781582995](https://wa.me/967781582995)"><img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" /></a>
+  <a href="[https://github.com/mohammed73nabil-beep](https://github.com/mohammed73nabil-beep)"><img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" /></a>
+  <img src="[https://komarev.com/ghpvc/?username=mohammed73nabil-beep&label=Views&color=00B4D8&style=for-the-badge](https://komarev.com/ghpvc/?username=mohammed73nabil-beep&label=Views&color=00B4D8&style=for-the-badge)" alt="Profile Views" />
+</div>
 
-أهتم بهندسة وتطوير الأنظمة التي تحل مشكلات الأعمال الحقيقية، وتربط العمليات التشغيلية بالبيانات، وقواعد البيانات، والتحليلات الذكية.
+---
 
-<br/><a href="mailto:mohammed.73.nabil@gmail.com">
-  <img src="https://img.shields.io/badge/البريد_الإلكتروني-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://wa.me/967781582995">
-  <img src="https://img.shields.io/badge/واتساب-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-<a href="https://github.com/mohammed73nabil-beep">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/mohammed-n-aburas-49025b294/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a><img src="https://komarev.com/ghpvc/?username=mohammed73nabil-beep&label=مشاهدات%20الملف&color=00B4D8&style=for-the-badge" /></div>---
+<div dir="rtl" align="right">
 
-👨‍💻 نبذة عني
+### 👨‍💻 من أنا | About Me
 
-أنا محمد نبيل أبوراس، مهندس ومطور مهتم بهندسة البرمجيات وبناء أنظمة الأعمال المتكاملة.
+أنا **محمد نبيل أبوراس**، مطور برمجيات متكامل ومهندس أنظمة أعمال (**Full-Stack Developer & Business Systems Engineer**) ومؤسس **MDAR SOFT**.  
+أتخصص في بناء الأنظمة المؤسسية الحقيقية والعميقة تقنياً: من **أنظمة ERP والمحاسبة متعددة الفروع** والربط مع **الفوترة الإلكترونية السعودية (ZATCA المرحلة الثانية)**، إلى **منظومات التجارة الإلكترونية (تطبيقات Flutter + لوحات تحكم)**، وصولاً إلى **منصات التحليل المالي وذكاء القرار بالذكاء الاصطناعي**.
 
-أركز على تطوير حلول تقنية تساعد الشركات على إدارة عملياتها، وتنظيم بياناتها، وتحسين قراراتها من خلال أنظمة مترابطة وقابلة للتوسع.
+</div>
 
-لا يقتصر اهتمامي على تطوير الواجهات أو كتابة الأكواد، بل يمتد إلى فهم دورة العمل داخل المنشآت، وتحليل المتطلبات، وتصميم قواعد البيانات، وبناء المنطق المحاسبي والتشغيلي، وربط الأنظمة ببعضها.
-
+```typescript
 const engineer = {
-  name: "محمد نبيل محمد علي أبوراس",
-  title: "مهندس نظم وحلول أعمال",
-  brand: "مدار | MDAR",
-  location: "اليمن | العمل عن بُعد",
-
-  education: {
-    degree: "بكالوريوس تقنية المعلومات",
-    university: "جامعة العلوم والتكنولوجيا",
-    expectedGraduation: 2027
-  },
-
-  specialization: [
-    "هندسة البرمجيات وتطوير الأنظمة",
-    "أنظمة ERP والمحاسبة وإدارة الأعمال",
-    "تصميم قواعد البيانات وإدارة البيانات",
-    "تكامل الأنظمة وواجهات API",
-    "تحليل البيانات وذكاء الأعمال",
-    "تطبيقات الذكاء الاصطناعي في الأعمال"
-  ],
-
-  technologies: [
-    "Laravel",
-    "PHP",
-    "React",
-    "MySQL",
-    "Flutter",
-    "Python",
-    "SQL"
-  ],
-
-  philosophy: "أبني أنظمة تحل مشكلات حقيقية وتحوّل البيانات إلى قيمة."
+  name: "Mohammed Nabil Aburas",
+  role: "Full-Stack Developer & Business Systems Engineer",
+  brand: "MDAR SOFT",
+  location: "Sana'a, Yemen (Working Remotely across KSA & MENA)",
+  education: "B.Sc. in Information Technology Engineering (Class of 2026)",
+  philosophy: "Engineering real-world, technically deep systems—not surface-level demos."
 };
+```
 
 ---
 
-🎯 رؤيتي المهنية
+### 📊 أبرز المؤشرات | Key Highlights
 
-أطمح إلى بناء حلول تقنية متكاملة تساعد المؤسسات والشركات على التحول الرقمي، من خلال الجمع بين هندسة الأنظمة، وإدارة البيانات، والأتمتة، والتحليلات الذكية.
-
-أركز على أربعة محاور رئيسية:
-
-المجال| التوجه
-🏢 هندسة الأنظمة| بناء أنظمة ERP وحلول إدارة الأعمال
-🗄️ هندسة البيانات| تصميم قواعد البيانات وربط مصادر البيانات
-📊 ذكاء الأعمال| تحليل البيانات وبناء التقارير ومؤشرات الأداء
-🧠 الذكاء الاصطناعي| تطوير حلول ذكية لدعم القرارات وأتمتة العمليات
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="20%"><h3>10+</h3><sub>أنظمة ومواقع إنتاجية</sub></td>
+      <td align="center" width="20%"><h3>ZATCA P2</h3><sub>توقيع وربط XML فعلي</sub></td>
+      <td align="center" width="20%"><h3>4+</h3><sub>منصات ERP و SaaS</sub></td>
+      <td align="center" width="20%"><h3>Full-Stack</h3><sub>ويب • موبايل • ذكاء اصطناعي</sub></td>
+      <td align="center" width="20%"><h3>100%</h3><sub>هندسة برمجية نظيفة</sub></td>
+    </tr>
+  </table>
+</div>
 
 ---
 
-🛠️ التقنيات والأدوات
+### 🛠️ التقنيات والأدوات | Tech Stack
 
-<div align="center">تطوير الأنظمة والخلفية
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,mysql" />تطوير الواجهات وتطبيقات الويب
+**Backend & Databases**  
+<img src="[https://skillicons.dev/icons?i=laravel,php,fastapi,python,mysql](https://skillicons.dev/icons?i=laravel,php,fastapi,python,mysql)" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,js,ts" />تطوير تطبيقات الهاتف
+**Frontend & Web**  
+<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,js,ts](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,js,ts)" />
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" />تحليل البيانات والذكاء الاصطناعي
+**Mobile Development**  
+<img src="[https://skillicons.dev/icons?i=flutter,dart,androidstudio](https://skillicons.dev/icons?i=flutter,dart,androidstudio)" />
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn" /><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />الأدوات وبيئة العمل
+**AI, Data Science & BI**  
+<img src="[https://skillicons.dev/icons?i=pytorch,sklearn,anaconda](https://skillicons.dev/icons?i=pytorch,sklearn,anaconda)" />
+<br/>
+<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)" alt="Pandas" />
+<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)" alt="Power BI" />
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" /></div>---
+**DevOps & Tools**  
+<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,postman](https://skillicons.dev/icons?i=git,github,linux,vscode,postman)" />
 
-🏗️ مجالات هندسة الأنظمة
+</div>
 
-أهتم ببناء الأنظمة من منظور معماري متكامل، بداية من فهم متطلبات العمل وحتى الاختبار والتشغيل.
+---
 
+### 🏗️ معمارية الأنظمة | System Architecture
+
+```mermaid
 flowchart TD
-    A["تحليل احتياجات الأعمال"] --> B["تصميم معمارية النظام"]
-    B --> C["تصميم قواعد البيانات"]
-    C --> D["تطوير الأنظمة والخدمات"]
-    D --> E["ربط الأنظمة وواجهات API"]
-    E --> F["معالجة البيانات وتحليلها"]
-    F --> G["التقارير ومؤشرات الأداء"]
-    G --> H["دعم القرارات والتحسين المستمر"]
-
-أهم المجالات التي أعمل عليها
-
-- أنظمة تخطيط موارد المؤسسات ERP.
-- الأنظمة المحاسبية وإدارة الحسابات.
-- إدارة المخزون والمشتريات والمبيعات.
-- أنظمة نقاط البيع POS.
-- إدارة الفروع والمستودعات.
-- تصميم قواعد البيانات والعلاقات المحاسبية.
-- تكامل الأنظمة عبر REST APIs.
-- بناء لوحات المعلومات والتقارير التحليلية.
-- تطبيقات الذكاء الاصطناعي لدعم الأعمال.
+    A[Client Layer: React / Inertia / Flutter Mobile] --> B[API Gateway & Auth Middleware]
+    B --> C{Core Business Engines}
+    C --> D[ERP & General Ledger Engine]
+    C --> E[ZATCA Phase 2 XML & XAdES Signer]
+    C --> F[FastAPI AI & Decision Intelligence]
+    D --> G[(MySQL Multi-Branch DB)]
+    E --> H[ZATCA Fatoora Portal]
+    F --> I[LightGBM / SHAP / Monte Carlo]
+```
 
 ---
 
-📋 المهارات التقنية
+### 🚀 أبرز الأنظمة والمشاريع | Featured Projects
 
-المجال| التقنيات والمهارات
-تطوير الأنظمة الخلفية| Laravel، PHP، REST APIs
-تطوير الواجهات| React، Inertia.js، Tailwind CSS
-قواعد البيانات| MySQL، SQL، تصميم العلاقات
-تطبيقات الهاتف| Flutter، Dart
-تحليل البيانات| Python، Pandas، Excel
-ذكاء الأعمال| Power BI، التقارير ومؤشرات الأداء
-الذكاء الاصطناعي| Machine Learning، PyTorch، Scikit-learn
-هندسة الأنظمة| Architecture، Business Logic، Integration
-إدارة الإصدارات| Git، GitHub
-الاختبار والجودة| Automated Testing، Database Validation
-
----
-
-🚀 أبرز المشاريع
-
-1. 🏢 مدار | نظام إدارة الأعمال والمحاسبة ERP
-
-المشروع الرئيسي في مسيرتي التقنية.
-
-نظام متكامل لإدارة العمليات التجارية والمحاسبية، يستهدف الشركات والمنشآت التجارية متعددة الفروع.
-
-التقنيات:
-
-"Laravel 12" "React 19" "Inertia.js" "MySQL" "Tailwind CSS"
-
-المكونات الرئيسية:
-
-- إدارة المنتجات والتصنيفات.
-- إدارة المشتريات والمبيعات.
-- نقاط البيع POS.
-- إدارة المخزون والأرقام التسلسلية.
-- إدارة المستودعات والفروع.
-- إدارة المستخدمين والصلاحيات.
-- العمليات المحاسبية والقيود اليومية.
-- التقارير المالية والتشغيلية.
-- تصميم بنية قابلة للتوسع والتكامل مع الخدمات الخارجية.
-
-التوجه المستقبلي: تطوير التحليلات الذكية، وأتمتة العمليات، والتكامل مع متطلبات الفوترة الإلكترونية السعودية.
-
----
-
-2. 📱 United Innovation Trading | منصة التجارة الإلكترونية
-
-منظومة تجارة إلكترونية تعتمد على تطبيق الهاتف المحمول وخدمات خلفية لإدارة المتجر والطلبات والمنتجات.
-
-التقنيات:
-
-"Flutter" "Dart" "Laravel" "MySQL" "REST API"
-
-المكونات:
-
-- تطبيق تجارة إلكترونية متعدد المنصات.
-- إدارة المنتجات والتصنيفات والعلامات التجارية.
-- نظام المصادقة وإدارة المستخدمين.
-- إدارة سلة التسوق والطلبات.
-- ربط التطبيق بالخدمات الخلفية.
-- التحقق من الأسعار والمخزون من الخادم.
-- حماية العمليات المالية ومنع تكرار الطلبات.
+<table>
+  <tr>
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">🏢 نظام MDAR SOFT ERP</h4>
+      <p align="center" dir="ltr">
+        <code>Laravel 12</code> <code>React</code> <code>Inertia.js</code> <code>MySQL</code>
+      </p>
+      <p>نظام محاسبي وإداري متكامل متعدد الفروع بعزل أمني صارم، يشمل الأستاذ العام، نقاط البيع (POS)، تتبع المخزون بالرقم التسلسلي وIMEI، حساب تكلفة البضاعة المباعة تلقائياً، والربط والتوقيع المباشر مع <b>الفوترة الإلكترونية ZATCA المرحلة الثانية</b>.</p>
+    </td>
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">🧠 منصة ذكاء القرار (Decision Intelligence)</h4>
+      <p align="center" dir="ltr">
+        <code>Python</code> <code>FastAPI</code> <code>LightGBM</code> <code>SHAP</code> <code>React</code>
+      </p>
+      <p>محرك تحليلات مالية وتشغيلية مدعوم بالذكاء الاصطناعي للتنبؤ المالي وتفسير النتائج عبر <b>SHAP</b>، مع اكتشاف الحالات الشاذة (Isolation Forest) ومحاكاة المخاطر بطريقة مونت كارلو.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">📱 منظومة التجارة الإلكترونية المتكاملة</h4>
+      <p align="center" dir="ltr">
+        <code>Flutter</code> <code>Dart</code> <code>Laravel 12</code> <code>React</code>
+      </p>
+      <p>تطبيق تسوق متعدد المنصات مرتبط بـ REST API عالي الموثوقية مع حجز المخزون والضريبة ورمز ZATCA QR، ولوحة تحكم شاملة لإدارة الطلبات والمرتجعات (RMA) والكوبونات والتحليلات.</p>
+    </td>
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">📄 منصة عُروض (Oroud SaaS)</h4>
+      <p align="center" dir="ltr">
+        <code>Laravel</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>MySQL</code>
+      </p>
+      <p>منصة سحابية متعددة المستأجرين لإدارة عروض الأسعار والعقود، تدعم توليد رمز ZATCA QR، والربط مع واتساب، وتتبع مراحل التنفيذ، مع لوحة إدارة مركزية.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">🏭 نظام ERP لتصنيع الكرفانات</h4>
+      <p align="center" dir="ltr">
+        <code>Laravel 12</code> <code>Filament v5</code> <code>React</code> <code>MySQL</code>
+      </p>
+      <p>نظام صناعي مخصص لمصانع الكرفانات يتضمن حساب تكلفة المواد (BOM) تلقائياً، ولوحات متابعة الإنتاج بنظام Kanban، وصلاحيات دقيقة للفرق.</p>
+    </td>
+    <td width="50%" valign="top" dir="rtl" align="right">
+      <h4 align="center">💊 نظام إدارة الصيدليات</h4>
+      <p align="center" dir="ltr">
+        <code>Laravel 11</code> <code>React</code> <code>Vite</code> <code>MySQL</code>
+      </p>
+      <p>نظام تشغيل متكامل للصيدليات يضم نقطة بيع سريعة، وتتبع تواريخ الصلاحية والتشغيلات، وإدارة المشتريات والموردين، وتقارير مالية فورية.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-3. 🧠 منصة ذكية لدعم القرارات وتحليل البيانات
+### 📋 مصفوفة المهارات | Skills Matrix
 
-توجه تقني يهدف إلى تحويل البيانات التشغيلية والمالية إلى معلومات قابلة للاستخدام في اتخاذ القرارات.
-
-التقنيات:
-
-"Python" "FastAPI" "Machine Learning" "Pandas" "SHAP"
-
-مجالات العمل والتطوير:
-
-- تحليل البيانات المالية والتشغيلية.
-- التنبؤ بالاتجاهات.
-- اكتشاف القيم والأنماط غير الطبيعية.
-- تفسير نتائج نماذج الذكاء الاصطناعي.
-- بناء مؤشرات أداء لدعم الإدارة.
-- ربط مخرجات التحليل بأنظمة الأعمال.
+| المجال | التقنيات الأساسية | المستوى |
+| :--- | :--- | :---: |
+| **تطوير الواجهات الخلفية (Backend)** | Laravel 12, PHP 8.3, REST APIs, Multi-Tenancy | ⭐⭐⭐⭐⭐ |
+| **تطوير الواجهات الأمامية (Frontend)** | React.js, Inertia.js, Next.js, Tailwind CSS | ⭐⭐⭐⭐⭐ |
+| **تطوير تطبيقات الموبايل (Mobile)** | Flutter, Dart, State Management, REST Sync | ⭐⭐⭐⭐☆ |
+| **الأنظمة المحاسبية و ERP** | General Ledger, COGS, IMEI Tracking, ZATCA Phase 2 | ⭐⭐⭐⭐⭐ |
+| **الذكاء الاصطناعي وتحليل البيانات** | Python, FastAPI, LightGBM, SHAP, Power BI | ⭐⭐⭐⭐☆ |
+| **النشر وتحسين محركات البحث (SEO)** | Hostinger SSH, Linux, Search Console, Analytics | ⭐⭐⭐⭐☆ |
 
 ---
 
-4. 🩺 Smart Diabetes Health Platform | منصة ذكية لدعم مرضى السكري
+### 🎯 التركيز الحالي | Current Focus
 
-مشروع أكاديمي تطبيقي يهدف إلى توظيف التقنيات الحديثة والذكاء الاصطناعي في تطوير منصة صحية رقمية.
-
-التقنيات:
-
-"Flutter" "Dart" "ASP.NET Core" "C#" "SQL Server" "Python" "AI"
-
-المكونات:
-
-- تطبيق هاتف لإدارة تجربة المستخدم.
-- خدمات خلفية لإدارة البيانات.
-- قواعد بيانات لإدارة المعلومات.
-- تكامل الخدمات والإشعارات.
-- نماذج تعلم آلي وتعلم عميق.
-- تطبيقات الذكاء الاصطناعي في تحليل البيانات الصحية.
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="25%"><b>🏢 أنظمة ERP</b><br/><sub>تطوير MDAR SOFT ERP وربط ZATCA B2B</sub></td>
+      <td align="center" width="25%"><b>🧠 الذكاء التطبيقي</b><br/><sub>التنبؤ المالي ودعم القرار</sub></td>
+      <td align="center" width="25%"><b>📱 تطبيقات الموبايل</b><br/><sub>منظومات Flutter عالية الأداء</sub></td>
+      <td align="center" width="25%"><b>🎓 تخرج 2026</b><br/><sub>مشاريع هندسة تقنية المعلومات</sub></td>
+    </tr>
+  </table>
+</div>
 
 ---
 
-🎓 التعليم والشهادات
+### 📈 إحصائيات GitHub | GitHub Analytics
 
-التعليم الأكاديمي
+<div align="center">
+  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=mohammed73nabil-beep&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8](https://github-readme-streak-stats.herokuapp.com/?user=mohammed73nabil-beep&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8)" />
+</div>
 
-جامعة العلوم والتكنولوجيا
+<br/>
 
-- الدرجة العلمية: بكالوريوس تقنية المعلومات.
-- التخصص: تقنية المعلومات.
-- المعدل الأكاديمي: 78%.
-- التخرج المتوقع: 2027.
-
-الشهادات المهنية
-
-IBM – Python for Data Science, AI & Development
-
-- الجهة: IBM.
-- المجال: Python وعلوم البيانات والذكاء الاصطناعي.
-
-IBM – Flutter and Dart
-
-- الجهة: IBM.
-- المجال: تطوير تطبيقات الهاتف باستخدام Flutter وDart.
+<div align="center">
+  <img src="[https://github-readme-activity-graph.vercel.app/graph?username=mohammed73nabil-beep&bg_color=0D1117&color=00B4D8&line=0A4D8C&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=mohammed73nabil-beep&bg_color=0D1117&color=00B4D8&line=0A4D8C&point=FFFFFF&area=true&hide_border=true)" width="100%" />
+</div>
 
 ---
 
-🧭 رحلتي المهنية
+### 🐍 نشاط المساهمات | Contribution Snake
 
-<div align="center">المرحلة| المجال| الهدف
-01| أساسيات التقنية| البرمجة وقواعد البيانات والخوارزميات
-02| تطوير البرمجيات| بناء تطبيقات الويب والأنظمة
-03| هندسة الأعمال| أنظمة ERP والمحاسبة والإدارة
-04| تكامل الأنظمة| APIs وربط التطبيقات والخدمات
-05| البيانات والذكاء الاصطناعي| التحليل والتنبؤ ودعم القرارات
-06| مدار| بناء حلول تقنية ومنتجات أعمال قابلة للنمو
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake-dark.svg)" />
+    <source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake.svg)" />
+    <img alt="github contribution grid snake animation" src="[https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake-dark.svg)" />
+  </picture>
+</div>
 
-</div>---
+---
 
-🎯 ما أعمل عليه حاليًا
+### ⚙️ منهجية هندسة البرمجيات | Engineering Process
 
-<div align="center">🏢 أنظمة الأعمال| 📊 البيانات
-تطوير وتوسيع مدار ERP| تحليل البيانات ومؤشرات الأداء
-تحسين العمليات المحاسبية| بناء تقارير ذكية
-
-🧠 الذكاء الاصطناعي| 📱 التطبيقات
-دمج الذكاء الاصطناعي في الأنظمة| تطوير تطبيقات متكاملة
-دعم القرارات والتنبؤ| ربط تطبيقات الهاتف بالخدمات الخلفية
-
-</div>---
-
-💡 فلسفتي في تطوير البرمجيات
-
-أؤمن أن النظام الناجح لا يُقاس بعدد الشاشات أو حجم الكود، وإنما بقدرته على حل مشكلة حقيقية والعمل بصورة موثوقة.
-
-<div align="center">المبدأ| ما يعنيه بالنسبة لي
-🔐 الأمان أولًا| حماية البيانات والصلاحيات
-🧩 المعمارية الجيدة| أنظمة منظمة وقابلة للتوسع
-📊 دقة البيانات| بيانات صحيحة ومترابطة
-⚙️ أتمتة العمليات| تقليل العمل اليدوي والأخطاء
-🧪 الاختبارات| التحقق من صحة النظام قبل التشغيل
-🎯 قيمة الأعمال| التقنية وسيلة لتحسين العمل
-
-</div>---
-
-📈 إحصائيات GitHub
-
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammed73nabil-beep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8&locale=ar" /><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed73nabil-beep&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&locale=ar" /><br/><img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammed73nabil-beep&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" /><br/><img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammed73nabil-beep&bg_color=0D1117&color=00B4D8&line=0A4D8C&point=FFFFFF&area=true&hide_border=true" width="100%" /></div>---
-
-🐍 سجل المساهمات البرمجية
-
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake.svg" />
-  <img alt="رسوم متحركة لمساهمات GitHub" src="https://raw.githubusercontent.com/mohammed73nabil-beep/mohammed73nabil-beep/output/github-contribution-grid-snake-dark.svg" />
-</picture></div>---
-
-⚙️ منهجيتي في بناء الأنظمة
-
+```mermaid
 flowchart LR
-    A["01 تحليل المتطلبات"] --> B["02 فهم دورة العمل"]
-    B --> C["03 تصميم المعمارية"]
-    C --> D["04 تصميم قاعدة البيانات"]
-    D --> E["05 التطوير والتنفيذ"]
-    E --> F["06 الاختبار والتدقيق"]
-    F --> G["07 النشر والتشغيل"]
-    G --> H["08 الصيانة والتطوير"]
+    A[1. Discovery & Domain Modeling] --> B[2. Database & API Architecture]
+    B --> C[3. Iterative Sprint Delivery]
+    C --> D[4. Security & Accounting Audit]
+    D --> E[5. Automated Testing & Deploy]
+```
 
 ---
 
-🤝 التواصل والتعاون
+### 🤝 تواصل معي | Connect With Me
 
-أرحب بالتعاون في المشاريع التقنية وتطوير حلول الأعمال والأنظمة المؤسسية.
+<div align="center" dir="rtl">
+  <p><b>متاح لتصميم وبناء أنظمة الأعمال (ERP)، وتطوير التطبيقات والمنصات، والاستشارات التقنية</b></p>
+</div>
 
-مجالات التعاون:
+<div align="center">
+  <a href="mailto:mohammed.73.nabil@gmail.com"><img src="[https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)" /></a>
+  <a href="[https://wa.me/967781582995](https://wa.me/967781582995)"><img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" /></a>
+</div>
 
-- هندسة وتطوير أنظمة ERP.
-- تطوير الأنظمة المحاسبية والتجارية.
-- تصميم قواعد البيانات.
-- تطوير تطبيقات الويب والهاتف.
-- تكامل الأنظمة وواجهات API.
-- تحليل البيانات وبناء الحلول الذكية.
-- الاستشارات التقنية وهندسة الحلول.
-
-<div align="center"><a href="mailto:mohammed.73.nabil@gmail.com">
-  <img src="https://img.shields.io/badge/تواصل_عبر_البريد-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a><a href="https://wa.me/967781582995">
-  <img src="https://img.shields.io/badge/تواصل_عبر_واتساب-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a><a href="https://www.linkedin.com/in/mohammed-n-aburas-49025b294/">
-  <img src="https://img.shields.io/badge/ملفي_على_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a><br/><br/>
-
-محمد نبيل أبوراس
-
-أبني أنظمة، لا مجرد أكواد.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0A4D8C,100:0D1117&height=120&section=footer" width="100%" /></div>
+<div align="center">
+  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0A4D8C,100:0D1117&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0A4D8C,100:0D1117&height=110&section=footer)" width="100%" />
+</div>
